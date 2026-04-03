@@ -2,7 +2,6 @@
 
 Command | Type | Parameter | Description | Example | Request Result   / Response | Note
 -- | -- | -- | -- | -- | -- | --
-code? | Query |   | security code 조회 | code? | security code : N |  
 sn? | Query |   | 장비 시리얼 번호 조회 | sn? | XXXXXXXX |  
 play | Control |   | 차임 MP3 테스트 재생 | play | play test |  
 svr? | Query |   | TCP 서버 IP/PORT 조회 | svr? | xxx.xxx.xxx.xxx port |  
@@ -27,7 +26,6 @@ cvt? | Query |   | 전화 방송 유효 시간 조회 | cvt? | cvt 10 | 단위:
 cvt | Set |   |   | cvt 10 | CALL VALID TIME SEC   OK | 단위: 초
 lto? | Query |   | LIVE 방송 타임아웃 조회 | lto? | lbt N | 단위: 초
 lto | Set | (sec) | LIVE 방송 타임아웃 설정 | lto 30 | LBT OK |  
-? | Help |   | 전체 명령 목록 조회 | ? | url 전송 |  
 반복설정? | Query |   | cdma 방송 후 녹음 파일 반복 횟수   조회 | 반복설정? | 3 |  
 반복안함 | Set |   | cdma 방송 후 녹음 파일 반복   안하게 설정 | 반복안함 | Repeat OFF |  
 반복설정 | Set |   | cdma 방송 후 녹음 파일 반복 횟수   설정 | 반복설정 4 | REC CNT OK |  
