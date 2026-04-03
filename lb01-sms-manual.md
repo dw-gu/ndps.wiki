@@ -1,6 +1,5 @@
 Command | Type | Parameter | Description | Example | Request Result   / Response | Note
 -- | -- | -- | -- | -- | -- | --
-code? | Query |   | security code 조회 | code? | security code : N |  
 sn? | Query |   | 장비 시리얼 번호 조회 | sn? | XXXXXXXX |  
 play | Control |   | 차임 MP3 테스트 재생 | play | play test |  
 svr? | Query |   | TCP 서버 IP/PORT 조회 | svr? | xxx.xxx.xxx.xxx port |  
